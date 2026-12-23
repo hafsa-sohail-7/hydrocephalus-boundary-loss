@@ -44,7 +44,7 @@ weights/    put the downloaded weights here
 
 ## Trained weights
 
-Download: **PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE**
+Download: https://drive.google.com/drive/folders/1b52aDc2HLVgKFeM0J6AsC8_kav-hErMH?usp=sharing
 
 Put the 15 folders (`dice_fold1` ... `dice_hausdorff_fold5`) in `weights/`. Each folder has `best.pt`, the epoch with the best validation Dice.
 
