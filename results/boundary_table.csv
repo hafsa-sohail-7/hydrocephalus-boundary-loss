@@ -1,0 +1,4 @@
+Loss,HD (px),HD95 (px),ASSD (px),Empty predictions
+Dice (baseline),2.96 ± 1.50,2.11 ± 1.12,0.34 ± 0.23,8
+Dice + Boundary,2.65 ± 1.28,1.86 ± 0.92,0.29 ± 0.18,3
+Dice + Hausdorff,2.83 ± 1.60,2.08 ± 1.26,0.35 ± 0.31,16
